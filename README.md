@@ -1,3 +1,4 @@
+# ASHWIN S NAMBIAR (VML24CS067)
 # Priority CPU Scheduling (Non-Preemptive)
 
 This repository contains a C program that implements **Non-Preemptive Priority CPU Scheduling**.
